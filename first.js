@@ -68,7 +68,7 @@ function OrderDilevry(DilevryLocation)
 
         },2000)
     })
-
+    console.log("hello coder army");
     return prom;
 }
 
