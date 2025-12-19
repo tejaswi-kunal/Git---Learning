@@ -90,3 +90,6 @@ console.log("hello from the feature branch");
 
 console.log("feture again");
 console.log("lets see if the changes takes place or not");
+
+console.log("bug resolved");
+console.log("No new bug is present");
