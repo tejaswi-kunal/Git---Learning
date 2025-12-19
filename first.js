@@ -96,3 +96,5 @@ console.log("No new bug is present");
 console.log("integrated the payement gateway");
 console.log("debit card payment accepted");
 
+console.log("Upi payment is also integrated");
+console.log("now we will accept both debit and upi payments");
