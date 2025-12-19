@@ -68,11 +68,13 @@ function OrderDilevry(DilevryLocation)
 
         },2000)
     })
-    
+
     return prom;
 }
 
 const cart=["pizza","coke","sandwich"];
+
+console.log("hello bro");
 
 PlaceOrder(cart)
 .then(order=>PreparingOrder(order))
@@ -80,4 +82,4 @@ PlaceOrder(cart)
 .then(DilevryLocation=>OrderDilevry(DilevryLocation))
 .then(ratings=>console.log(ratings));
 
-
+console.log("project comleted");
