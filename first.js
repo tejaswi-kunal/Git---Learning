@@ -84,6 +84,3 @@ PlaceOrder(cart)
 
 console.log("project comleted");
 console.log("new html file implemented");
-
-// we have to solve a new bug 
-console.log("the bug solved");
