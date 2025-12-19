@@ -83,3 +83,4 @@ PlaceOrder(cart)
 .then(ratings=>console.log(ratings));
 
 console.log("project comleted");
+console.log("new html file implemented");
