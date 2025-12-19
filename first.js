@@ -93,3 +93,6 @@ console.log("lets see if the changes takes place or not");
 
 console.log("bug resolved");
 console.log("No new bug is present");
+console.log("integrated the payement gateway");
+console.log("debit card payment accepted");
+
