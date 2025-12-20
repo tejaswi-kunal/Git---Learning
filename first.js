@@ -98,6 +98,8 @@ console.log("debit card payment accepted");
 
 console.log("Upi payment is also integrated");
 console.log("now we will accept both debit and upi payments");
-
 console.log("Latest Update");
+
+console.log("collab with hdfc");
+console.log("credit payement accepted");
 
