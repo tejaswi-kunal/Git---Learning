@@ -105,3 +105,4 @@ console.log("credit payement accepted");
 
 console.log("footer");
 // here we will build the feature of the website 
+console.log("website footer established");
